@@ -1,1 +1,13 @@
-{"addons":{}}
+{
+  "addons": {
+    "mp-filter@sh8dowd": {
+      "updates": [
+        {
+          "version": "0.5.0",
+          "update_link": "https://github.com/Sh8dowd/sift-beta/releases/download/v0.5.0/sift-0.5.0.xpi",
+          "update_hash": "sha256:c37ff8146b9a8eeda548892ef72d016969e1c75a6af043970aea5b785561626d"
+        }
+      ]
+    }
+  }
+}
