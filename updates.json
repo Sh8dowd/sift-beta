@@ -6,6 +6,11 @@
           "version": "0.5.0",
           "update_link": "https://github.com/Sh8dowd/sift-beta/releases/download/v0.5.0/sift-0.5.0.xpi",
           "update_hash": "sha256:c37ff8146b9a8eeda548892ef72d016969e1c75a6af043970aea5b785561626d"
+        },
+        {
+          "version": "0.5.1",
+          "update_link": "https://github.com/sh8dowd/sift-beta/releases/download/v0.5.1/sift-0.5.1.xpi",
+          "update_hash": "sha256:47c4acfd07373d8fcad608eb701daf58ec75f103729e4c7cce79c9d4c0c60cd7"
         }
       ]
     }
